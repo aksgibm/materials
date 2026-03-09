@@ -33,7 +33,7 @@ dependencies = [
 	"mordred",
 	# "triton==2.2.0",
 	"ase==3.24.0",
-	"setuptools",
+	"setuptools<71",
 	# "torch-scatter",
 	"ipykernel",
 	"torch_nl==0.3",
